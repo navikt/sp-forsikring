@@ -13,12 +13,12 @@ Vurderer hvilken forsikring en person har for sykepenger, til bruk for å regne 
 ## Integrasjoner
 
 - **Mottar** behov fra Spleis på rapiden, og hendelsene `vedtak_fattet`, `selvstendig_utbetalt_etter_ventetid` og `selvstendig_ingen_dager_igjen`.
-- **Henter** rettighetskategorien fra [sp-rettighetskategori](https://github.com/navikt/helse-sp-rettighetskategori), og alle individuelle forsikringer personen har hatt fra en replika av Infotrygd-databasen.
+- **Henter** rettighetskategorien fra [sp-rettighetskategori](https://github.com/navikt/sp-rettighetskategori), og alle individuelle forsikringer personen har hatt fra en replika av Infotrygd-databasen.
 - **Sender** løsninger, `endret_forsikringsvurdering` og subsumsjoner på rapiden. Oppgaver opprettes i Oppgave (Gosys).
 - **Svarer** på HTTP-kall:
   - Spesialist, spre-gosys og Sporbar henter vurderinger med maskin-til-maskin-token.
   - Speil ber om ny sjekk mot Infotrygd på vegne av saksbehandleren.
-  - [sp-forsikring-statistikk](https://github.com/navikt/helse-sp-forsikring-statistikk) henter utbetalte summer per forsikringstype.
+  - [sp-forsikring-statistikk](https://github.com/navikt/sp-forsikring-statistikk) henter utbetalte summer per forsikringstype.
   - `flex-sykmeldinger-backend` (team Flex) har tilgang til et endepunkt som vurderer forsikring uten å lagre noe.
 
 ## Moduler

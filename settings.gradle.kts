@@ -1,4 +1,4 @@
-rootProject.name = "helse-sp-forsikring"
+rootProject.name = "sp-forsikring-parent"
 include(
     "migreringer",
     "sp-forsikring",

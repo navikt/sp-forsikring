@@ -1,5 +1,5 @@
 plugins {
-    id("no.nav.sykepenger.deployable")
+    id("no.nav.sykepenger.gradle-plugins.deployable")
 }
 
 sykepengerDeployable {
@@ -15,7 +15,7 @@ dependencies {
     implementation(libs.bundles.ktor.server)
     implementation(libs.httpclient5.fluent)
     implementation(libs.kotlinx.coroutines.core)
-    implementation(libs.sykepengerLibs.logging)
+    implementation(libs.sp.libs.logging)
     implementation(libs.kotliquery)
     implementation(libs.flyway.database.postgresql)
     implementation(libs.tbd.libs.access.token.provider.api)
@@ -26,7 +26,7 @@ dependencies {
     implementation(project(":migreringer"))
 
     testImplementation(libs.flyway.database.oracle)
-    testImplementation(libs.sykepengerLibs.testing)
+    testImplementation(libs.sp.libs.testing)
     testImplementation(libs.tbd.libs.rapids.and.rivers.test)
     testImplementation(libs.mock.oauth2.server)
     testImplementation(libs.wiremock)
