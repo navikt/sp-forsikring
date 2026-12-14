@@ -3,7 +3,7 @@ flyway = "13.13.0"
 coroutines = "1.11.0"
 ktor = "3.6.2"
 tbd-libs = "20261213.0952"
-sykepengerGradlePlugins = "20261213.1315"
+sykepengerGradlePlugins = "20261214.0829"
 testcontainers = "2.0.5"
 
 [libraries]
@@ -33,7 +33,7 @@ postgresql = "org.postgresql:postgresql:42.7.15"
 rapids-and-rivers = "com.github.navikt:rapids-and-rivers:2026111908531795074794"
 ojdbc11 = "com.oracle.database.jdbc:ojdbc11:23.26.4.0.0"
 
-mock-oauth2-server = "no.nav.security:mock-oauth2-server:7.0.2"
+mock-oauth2-server = "no.nav.security:mock-oauth2-server:8.0.0"
 sp-libs-logging = "no.nav.sykepenger.libs:sp-libs-logging:20261213.1335"
 sp-libs-testing = "no.nav.sykepenger.libs:sp-libs-testing:20261213.1335"
 tbd-libs-rapids-and-rivers-test = { module = "com.github.navikt.tbd-libs:rapids-and-rivers-test", version.ref = "tbd-libs" }
