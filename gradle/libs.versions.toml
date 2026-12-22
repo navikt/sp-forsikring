@@ -10,7 +10,7 @@ testcontainers = "2.0.5"
 flyway-database-oracle = { module = "org.flywaydb:flyway-database-oracle", version.ref = "flyway" }
 flyway-database-postgresql = { module = "org.flywaydb:flyway-database-postgresql", version.ref = "flyway" }
 hikaricp = "com.zaxxer:HikariCP:7.1.0"
-cloud-sql-postgres-socket-factory = "com.google.cloud.sql:postgres-socket-factory:1.31.2"
+cloud-sql-postgres-socket-factory = "com.google.cloud.sql:postgres-socket-factory:1.31.3"
 httpclient5-fluent = "org.apache.httpcomponents.client5:httpclient5-fluent:5.6.6"
 kotliquery = "com.github.seratch:kotliquery:1.9.1"
 ktor-serialization-jackson3 = { module = "io.ktor:ktor-serialization-jackson3", version.ref = "ktor" }
@@ -40,7 +40,7 @@ tbd-libs-rapids-and-rivers-test = { module = "com.github.navikt.tbd-libs:rapids-
 testcontainers-kafka = { module = "org.testcontainers:testcontainers-kafka", version.ref = "testcontainers" }
 testcontainers-postgres = { module = "org.testcontainers:testcontainers-postgresql", version.ref = "testcontainers" }
 testcontainers-oracle-free = { module = "org.testcontainers:testcontainers-oracle-free", version.ref = "testcontainers" }
-wiremock = "org.wiremock:wiremock-jetty12:3.13.2"
+wiremock = "org.wiremock:wiremock-jetty12:3.13.3"
 mockk = "io.mockk:mockk:1.14.13"
 
 [bundles]
